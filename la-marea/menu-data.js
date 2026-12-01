@@ -41,14 +41,16 @@ const MENU_FALLBACK = [
         descripcion: "Sobre pan de masa madre tostado, tomate semiseco confitado, brotes de albahaca fresca y aceite de oliva virgen extra.",
         descripcionEn: "On toasted sourdough bread, with confit semi-dried tomato, fresh basil shoots and extra virgin olive oil.",
         alergenos: "Pescado, Gluten",
-        precio: 6.9
+        precio: 6.9,
+        imagen: "img/platos/IMG_7184.png"
       },
       {
         nombre: "Gambones Crujientes en Panko con Cítricos",
         descripcion: "Colas de gambón envueltas en crujiente pan rallado japonés, con crema casera perfumada con lima, limón y naranja.",
         descripcionEn: "King prawn tails in a crispy Japanese breadcrumb coating, with a homemade cream scented with lime, lemon and orange.",
         alergenos: "Gluten, Crustáceos, Huevo",
-        precio: 14.9
+        precio: 14.9,
+        imagen: "img/platos/db7926c8-219b-4b16-b22a-becf6f1c5034.jpg"
       },
       {
         nombre: "Rejos Crujientes con Emulsión de Lima y Albahaca",
@@ -62,7 +64,8 @@ const MENU_FALLBACK = [
         descripcion: "Crujientes bocados de bacalao en tempura ligera con mayonesa casera de pimientos rojos asados al horno.",
         descripcionEn: "Crispy bites of cod in a light tempura batter, with homemade mayonnaise made from oven-roasted red peppers.",
         alergenos: "Pescado, Gluten, Huevo",
-        precio: 15.9
+        precio: 15.9,
+        imagen: "img/platos/f63ca96d-2824-4043-a042-faff26a670a0.jpg"
       },
       {
         nombre: "Titaina Marinera del Cabanyal",
@@ -127,7 +130,8 @@ const MENU_FALLBACK = [
         descripcion: "Tradicional barca de pan georgiana horneada al momento, rellena de mezcla fundente de quesos, yema de huevo y mantequilla.",
         descripcionEn: "Traditional Georgian bread boat baked to order, filled with a melting blend of cheeses, egg yolk and butter.",
         alergenos: "Gluten, Lácteos, Huevo",
-        precio: 15.9
+        precio: 15.9,
+        imagen: "img/platos/IMG_7193.png"
       },
       {
         nombre: "Pinsa de la Burrata con Cecina de León y Trufa",
@@ -235,7 +239,8 @@ const MENU_FALLBACK = [
         descripcion: "Nuestra receta tradicional horneada, con una textura suave y un corazón increíblemente cremoso sobre base de galleta.",
         descripcionEn: "Our traditional baked recipe, with a soft texture and an incredibly creamy centre on a biscuit base.",
         alergenos: "Gluten, Lácteos, Huevo",
-        precio: 6.5
+        precio: 6.5,
+        imagen: "img/platos/IMG_7188.png"
       },
       {
         nombre: "Brownie Deluxe",

@@ -605,7 +605,12 @@ const FOTOS_PLATOS = {
   "ensaladilla rusa de la casa con huevo poche": "img/platos/ensaladilla-rusa.jpeg",
   "bao de calamar crujiente con mayonesa dulce-picante": "img/platos/bao-calamar.jpeg",
   "the veggie bun": "img/platos/veggie-bun.jpeg",
-  "montadito de foie y manzana": "img/platos/montadito-foie.jpeg"
+  "montadito de foie y manzana": "img/platos/montadito-foie.jpeg",
+  "jachapuri: pan relleno de quesos y huevo": "img/platos/IMG_7193.png",
+  "gambones crujientes en panko con citricos": "img/platos/db7926c8-219b-4b16-b22a-becf6f1c5034.jpg",
+  "bacalao en tempura con mayonesa de pimiento asado": "img/platos/f63ca96d-2824-4043-a042-faff26a670a0.jpg",
+  "tarta de queso horneada": "img/platos/IMG_7188.png",
+  "tosta de sardina ahumada": "img/platos/IMG_7184.png"
 };
 
 function aplicarFotosLocales(menu) {
